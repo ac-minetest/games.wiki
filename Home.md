@@ -1,5 +1,12 @@
 Welcome to the games wiki!
 
+**Checkers**
+
+Checkers game field
+![checkers game field](https://raw.githubusercontent.com/ac-minetest/media/master/games/checkers1.jpg)
+
 **Sokoban**
 
-![checkers game field](https://raw.githubusercontent.com/ac-minetest/media/master/games/checkers1.jpg)
+Sokoban game field
+![sokoban game field](https://raw.githubusercontent.com/ac-minetest/media/master/games/sokoban1.jpg)
+
